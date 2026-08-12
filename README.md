@@ -38,14 +38,14 @@ Developed by final-year AI & Data Science engineering candidates from **Techno C
 
 ## **📁 Project Directory Structure**
 
-Talk\_with\_pdf/  
-├── .env                  \# Environment secrets (GEMINI\_API\_KEY)  
-├── backend/  
-│   └── brain.py          \# PDF parsing & Gemini API prompt engine  
-├── frontend/  
-│   └── app.py            \# Streamlit user interface  
-├── requirements.txt      \# Python package dependencies  
-└── README.md             \# Project documentation
+    Talk\_with\_pdf/  
+    ├── .env                  \# Environment secrets (GEMINI\_API\_KEY)  
+    ├── backend/  
+    │   └── brain.py          \# PDF parsing & Gemini API prompt engine  
+    ├── frontend/  
+    │   └── app.py            \# Streamlit user interface  
+    ├── requirements.txt      \# Python package dependencies  
+    └── README.md             \# Project documentation
 
 ## **🚀 Setup & Installation (VS Code)**
 
