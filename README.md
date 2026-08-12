@@ -53,54 +53,54 @@ Developed by final-year AI & Data Science engineering candidates from **Techno C
 
 Navigate to your workspace directory in the VS Code terminal (Ctrl \+ \~ / Cmd \+ \~):
 
-mkdir \-p Talk\_with\_pdf/backend Talk\_with\_pdf/frontend  
-cd Talk\_with\_pdf
+    mkdir \-p Talk\_with\_pdf/backend Talk\_with\_pdf/frontend  
+    cd Talk\_with\_pdf
 
 ### **2\. Set Up Virtual Environment (env)**
 
 Create and activate your Python virtual environment named env:
 
-\# Create environment  
-python \-m venv env
+    \# Create environment  
+    python \-m venv env
 
-\# Activate on Windows (PowerShell / Command Prompt):  
-.\\env\\Scripts\\activate
+    \# Activate on Windows (PowerShell / Command Prompt):  
+    .\\env\\Scripts\\activate
 
-\# Activate on macOS / Linux:  
-source env/bin/activate
+    \# Activate on macOS / Linux:  
+    source env/bin/activate
 
 ### **3\. Install Dependencies**
 
 Install all required packages from requirements.txt:
 
-pip install \-r requirements.txt
+    pip install \-r requirements.txt
 
 *Or install directly:*
 
-pip install streamlit google-generativeai pypdf python-dotenv
+    pip install streamlit google-genai pypdf python-dotenv
 
 ### **4\. Configure API Key (.env)**
 
 Create a file named .env in the root Talk\_with\_pdf folder:
 
-GEMINI\_API\_KEY=your\_actual\_google\_gemini\_api\_key\_here
+    GEMINI\_API\_KEY=your\_actual\_google\_gemini\_api\_key\_here
 
 ## **💻 Running the Application**
 
 Execute the Streamlit app from the project root directory:
 
-streamlit run frontend/app.py
+    streamlit run frontend/app.py
 
 The app will launch in your browser at http://localhost:8501.
 
 ## **🛠️ Technology Stack**
-
-| Layer | Technology |
-| :---- | :---- |
-| **Language** | Python 3.10+ |
-| **Frontend UI** | Streamlit |
-| **AI Model Engine** | Google Gemini API (google-generativeai) |
-| **PDF Extraction** | pypdf |
-| **Secrets Management** | python-dotenv |
-| **Institution / Sponsor** | Kyma AI Innovations & Techno College of Engineering Agartala |
+    
+    | Layer | Technology |
+    | :---- | :---- |
+    | **Language** | Python 3.10+ |
+    | **Frontend UI** | Streamlit |
+    | **AI Model Engine** | Google Gemini API (google-generativeai) |
+    | **PDF Extraction** | pypdf |
+    | **Secrets Management** | python-dotenv |
+    | **Institution / Sponsor** | Kyma AI Innovations & Techno College of Engineering Agartala |
 
