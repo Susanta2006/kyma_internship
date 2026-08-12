@@ -38,7 +38,7 @@ Developed by final-year AI & Data Science engineering candidates from **Techno C
 
 ## **📁 Project Directory Structure**
 
-    Talk\_with\_pdf/  
+    Talk_with_pdf/  
     ├── .env                  \# Environment secrets (GEMINI\_API\_KEY)  
     ├── backend/  
     │   └── brain.py          \# PDF parsing & Gemini API prompt engine  
@@ -53,18 +53,18 @@ Developed by final-year AI & Data Science engineering candidates from **Techno C
 
 Navigate to your workspace directory in the VS Code terminal (Ctrl \+ \~ / Cmd \+ \~):
 
-    mkdir \-p Talk\_with\_pdf/backend Talk\_with\_pdf/frontend  
-    cd Talk\_with\_pdf
+    mkdir -p Talk_with_pdf/backend Talk_with_pdf/frontend  
+    cd Talk_with_pdf
 
 ### **2\. Set Up Virtual Environment (env)**
 
 Create and activate your Python virtual environment named env:
 
     \# Create environment  
-    python \-m venv env
+    python -m venv env
 
     \# Activate on Windows (PowerShell / Command Prompt):  
-    .\\env\\Scripts\\activate
+    .\env\Scripts\activate
 
     \# Activate on macOS / Linux:  
     source env/bin/activate
@@ -73,7 +73,7 @@ Create and activate your Python virtual environment named env:
 
 Install all required packages from requirements.txt:
 
-    pip install \-r requirements.txt
+    pip install -r requirements.txt
 
 *Or install directly:*
 
