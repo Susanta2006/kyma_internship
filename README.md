@@ -83,7 +83,7 @@ Install all required packages from requirements.txt:
 
 Create a file named .env in the root Talk\_with\_pdf folder:
 
-    GEMINI\_API\_KEY=your\_actual\_google\_gemini\_api\_key\_here
+    GEMINI_API_KEY="your_actual_google_gemini_api_key_here"
 
 ## **💻 Running the Application**
 
